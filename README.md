@@ -4,10 +4,12 @@ A small Windows app that downloads historical tick data from Dukascopy and saves
 ticks (one file per day) or OHLC bars (M1 to D1, Bid / Ask / Mid), with or without volume,
 in the time zone you choose.
 
-**[Download TickDownloader.exe](https://github.com/nks1990/tick-downloader-releases/releases/latest/download/TickDownloader.exe)**
+**[Download the latest version](https://github.com/nks1990/tick-downloader-releases/releases/latest)**
+(the file ending in `setup.exe`)
 
-No installation: download the file and double-click it. Windows 10/11 (needs the WebView2
-runtime, which Windows 11 already has).
+Run the setup: it installs for your user only, no administrator rights needed. Windows 10/11
+(needs the WebView2 runtime, which Windows 11 already has). The app updates itself: when a new
+version is out it shows **Update now**.
 
 ## How it works
 
